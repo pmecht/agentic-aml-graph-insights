@@ -3,6 +3,8 @@
 ## Experiment artefacts
 
 This temporary repository contains selected outputs from my Agentic AI experiment.
+For an overview of the experiment, see the accompanying LinkedIn post.
+https://lnkd.in/p/eg-2Vvgj
 
 | Artefact | Description |
 |---|---|
@@ -12,6 +14,8 @@ This temporary repository contains selected outputs from my Agentic AI experimen
 | Video demonstration | Screen recording showing the experiment and its results |
 
 The published materials provide an overview of the experiment, its analytical outputs and the capabilities of locally running Agentic AI coding.
+
+
 
 ## Instruction
 
